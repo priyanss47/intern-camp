@@ -1,0 +1,7 @@
+ <section id="about" class="container">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate student and intern focused on building clean, user-friendly websites. 
+      Currently looking for opportunities to apply my web development skills and grow in a collaborative team.
+    </p>
+  </section>
